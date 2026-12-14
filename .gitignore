@@ -1,0 +1,13 @@
+config.php
+.env*
+copias/
+*.sql
+!emdur/schema.sql
+*.db
+*.gz
+*.zip
+*.log
+*.pem
+*.key
+uploads/
+data/
